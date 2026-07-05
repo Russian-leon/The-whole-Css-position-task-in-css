@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>it's Absolute-part</title>
+    <style>
+        /* this is only use absolute */
+        .container{
+            width:200px;
+            height:120px;
+            border:2px black solid;
+
+        }
+
+    .container .only-use-absolute{
+        position: absolute;
+        top: 30px;
+        left: 52px;
+        width:140px;
+        height:60px;
+        border: 2px black solid;
+        text-align: center;
+    }
+/* this code finishe here */
+
+.container-1{
+    width:200px;
+    height:150px;
+    margin-top:15px;
+    border:2px black solid;
+    
+}
+
+.buttom-on-top-right{
+    position: absolute;
+    width:50px;
+   height: 60px;
+   right:50px;
+   bottom: 20px;
+   left: 130px;
+    top: 200px ;
+    border: 2px black solid;
+}
+
+
+.card-inside-badge{
+    position: absolute;
+    margin:100px;
+    height: 160px;
+    padding:13px;
+    border: 2px rgb(0, 0, 0) solid;
+    border-radius: 30px;
+}
+
+.badge{
+    position: absolute;
+    display: flex;
+    width:30px;
+    height:29px;
+    padding:3px;
+    border-radius: 50%;
+    background-color: rgb(240, 27, 27);
+    color: white;
+    align-items: center;
+    justify-content: center;
+    left: 370px;
+    bottom:167px;
+}
+
+
+.title{
+  margin-top:40px;
+  display: inline-block;
+  justify-content: center;
+  color: rgb(223, 71, 25);
+
+}
+.text{
+    margin: 0;
+    color: rgb(12, 179, 20);
+}
+
+.middle{
+    margin-top: 400px;
+}
+
+.the-close-button{
+    position: absolute;
+    left: 250px;
+    top: 720px;
+    padding: 8px 17px;
+    color: white;
+    background-color: rgb(121, 19, 19);
+    border-radius: 5px;
+
+}
+
+.the-close-button:hover{
+     position: absolute;
+    left: 250px;
+    top: 720px;
+    padding: 8px 17px;
+    color: white;
+    background-color: rgb(16, 141, 48);
+    border-radius: 5px;
+   
+}
+
+
+.price-image-tag{
+    margin-top:50px;
+    width:250px;
+    height: 190px;
+    padding:50px;
+    border: 2px black solid;
+    border-radius: 30px;
+}
+.the-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    padding: 15px;
+    margin-left: 20px;
+    
+    
+}
+
+.price-tag{
+    position: absolute;
+    width:80px;
+    padding:13px;
+    border:2px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    background-color: rgb(25, 25, 157);
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+    right: 400px;
+    top:800px;
+    left:380px;
+}
+
+.price-tag::after{
+    content: "";
+    position:absolute;
+    left: -5px;
+    top: 50px;
+    width: 10px;
+    height:10px;   
+}
+/* .price-tag::before{
+     padding: 0 2px 2px ;
+     background-color: blue;
+
+
+} */
+
+/* i have doubt thsi part */
+/* how can i achive traiangle before*/
+
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+    
+
+
+
+<!--the-task-is-only-use-absolute-->
+       <div class="container">
+
+         <div class="only-use-absolute">Only using position:absolute(top-left)</div>
+       </div>
+
+
+<!--buttom on-top-right-->
+<div class="container-1">
+    <div class="buttom-on-top-right"></div>
+</div>
+
+
+<!-- the-next-quation-Create a card with a “NEW” badge -->
+
+<div class="card-inside-badge">
+
+    <span class="badge">New</span>
+    <h3 class="title">this is a new product</h3>
+    <p class="text">if you buy this product,it would be helpful for you enitr life</p>
+</div>
+
+
+<!-- the-next-quation-is-Add a close (×) button on top-right of modal using absolute -->
+        <div class="middle">
+            <button class="the-close-button">X</button>
+             <h2>close Button here</h2>
+             <p>this is middle of the close</p>
+        </div>
+
+
+
+
+  
+        <!-- the-next-quation-Create an image with a price tag overlay using absolute. -->
+        
+        <div class="price-image-tag" >
+
+            <img class="the-image" src="/asstes/image/Anker-Soundcore-Space-Q45-Noise-Cancelling-Headphones-c-SIMPLYTEK-LK-white.webp" alt="">
+            <span class="price-tag">320000/-</span>
+        </div>
+
+
+        <!--  -->
+
+
+
+</body>
+</html>

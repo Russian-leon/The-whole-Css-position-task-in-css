@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+.tooltip-container {
+  position: relative;   /* the "base" — anchor point */
+  display: inline-block;
+  top:50px;
+  left: 30px;
+}
+
+.tooltip-text {
+  visibility: hidden; 
+  position: absolute;   /* positioned relative to .tooltip-container */
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.tooltip-container:hover .tooltip-text {
+  visibility: visible;
+}
+
+ .the-main-of-compare p{
+  margin-left: 40px;
+
+}
+.the-main-of-compare p{
+  position: relative;
+  top: 50px;
+  left: 30px;
+}
+
+    </style>
+  </head>
+  <body>
+
+<div class="tooltip-container">
+  Hover me
+  <span class="tooltip-text">This is the tooltip!</span>
+</div>
+
+
+<!-- the-next-quation-Compare relative vs margin movement behavior. -->
+ <div class="the-main-of-compare">
+    <p>Compare relative vs margin</p>
+ </div>
+ 
+
+
+
+
+
+
+  </body>
+</html>

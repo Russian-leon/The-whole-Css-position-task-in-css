@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Relative (6-15)</title>
+    <style>
+        .the-box{
+            position:relative;
+            width:80px;
+            height:80px;
+            right: 20px;
+           
+            background-color: lightgreen;
+        }
+        
+        .Move-a-relative{
+            position: relative;
+            width:150px;
+            height:90px ;
+            padding:12px;
+            border-radius:12px;
+          
+            background-color: brown;
+            left: 10px;
+             top:30px;
+            } 
+            .the-button{
+                position:relative;
+              background-color: rgb(20, 20, 179);
+              width:130px;
+              padding:10px;
+              color: white;
+              top: 70px;
+              left: 40px;
+
+            }
+
+             .inside-content{
+                position: relative;
+                top: 110px;
+                width: 150px;
+                padding:150px;
+                border: 2px rgb(0, 0, 0) solid;
+                border-radius: 30px;
+
+
+             }
+            
+            .inside-content .this-label{
+                position: absolute;
+                top: 100px;
+                left: 150px;
+                font-size: 20px;
+                
+            }
+
+           .inside-content .the-over-card{
+                position: absolute;
+                top: 140px;
+                left: 135px;
+                display: flex;
+                width: 40px;
+                
+                }
+
+                .box{
+                    position: relative  ;
+                    top: 150px;
+                    width: 150px;
+                    height:150px;
+                    padding: 15px;
+                    color: white;
+                    font-weight: bold;
+
+                }
+
+                .box-1{
+                    background-color: blue;
+                }
+
+                .box-2{
+                    background-color: red;
+                     top:60px; 
+                    left: 40px;
+                    
+                }
+
+                .the-box-1{
+                    position: relative;
+                    top: 100px;
+                    height:150px;
+                    width:210px;
+                    border-radius: 30px;
+                    background-color: gray;
+                    color:white;
+                    padding: 15px;
+                    text-align: center;
+                
+                }
+
+                .the-message{
+                    position: relative;
+                    background-color: red;
+                    padding:7px 12px;
+                    border-radius: 50%;
+                    left:40px;
+                    bottom: 22px;
+                }
+
+                .heading-shift{
+                    position: relative;
+                    left:40px;
+                    top: 250px;
+                    color:green;
+                }
+
+                .list-of-item{
+                    display: flex;
+                    list-style: none;
+                    margin-top: 60px;
+
+                }
+                .nav-item{
+                    padding:10px 20px;
+                }
+            .nav-item-adjusted{
+                position: relative;
+                top:12px;
+                left: 12px;
+            }
+
+    </style>
+</head>
+<body>
+
+
+
+
+
+    <!-- the-task-from-now-start Relative (6–15)-->
+    
+    <div class="the-box">
+         move right 20px
+    </div>
+
+
+<!-- the-2nd-quation Move a relative  -->
+ <div class="Move-a-relative ">right-left-moved-box</div>
+
+
+ <!--3rd-the-button -->
+ <button class="the-button">Apply here</button>
+
+
+ <!-- 4th-task-Overlay a label slightly over a card  -->
+  <div class="inside-content">
+ <label for="" class="this-label">Enter your Email</label>
+  <div class="the-over-card">
+     <input type="text" name="email">
+  </div>
+  </div> 
+
+
+  <!-- the-next-quation-is-create 2 boxes over lapping  -->
+
+        <div class="box box-1">box1</div>
+        <div class="box box-2">box2</div>
+    
+
+        <!-- the-next-quation -->
+
+        <div class="the-box-1">
+             Mail Box
+            <span class="the-message">5</span>
+        </div>
+
+
+
+        <!-- the-next-quation-Shift heading text using relative positioning -->
+
+            <h1 class="heading-shift">Hello world</h1>
+
+
+
+            <!-- the-next-quation -->
+
+            <nav>
+                <ol class="list-of-item">
+                  <a class="nav-item" href=""><li>Home</li></a>
+                  <a class="nav-item" href=""><li>About</li></a>
+                  <a class="nav-item nav-item-adjusted" href=""><li>Go to Another page</li></a>
+                  <a class="nav-item" href=""><li>Returned to the Home page</li></a>
+                </ol>
+            </nav>
+
+
+
+
+        
+
+
+</body>
+</html>

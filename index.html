@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+        .box{
+            width:200px;
+            height:200px;
+           position: static;
+           /* border: 2px black; */
+           
+        }
+        .box1{
+            background-color: green;
+        }
+        .box2{
+            background-color: lightblue;
+
+        }
+        .box3{
+            background-color: lightgreen;
+        }
+
+        .top-left{
+            position: static;
+            width: 230px;
+            height:230px ;
+            left:40px;
+            top: 40px;
+           background-color: aqua;
+        }
+
+        .static-block{
+            position: static;
+            color: brown;
+}
+.card-static-all-element{
+position:static;
+ width:240px;
+ height:240px;
+ background-color: white;
+
+
+}
+.static-button{
+    width:50px;
+    height:30px;
+    background-color: rgb(58, 58, 240);
+    color: white;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+
+}
+/* this is design code is  Compare static elements  */
+.box-0{
+ position: static;
+ width: 80px;
+ height: 80px;
+
+}
+.box1 { background-color: crimson; }
+.box2 { background-color: royalblue; }
+.box3 { background-color: forestgreen; }
+
+.normal-box{
+    border: 2px dashed #ccc;
+      margin-bottom: 30px;
+}
+.flex-container{
+    display:flex;
+    border: 2px dashed #ccc;
+}
+</style>
+</head>
+<body style="background-color: black;">
+    
+
+    <!--  Create a layout with 3 boxes and apply position -->
+        <div class="box box1 ">Static-position1</div>
+        <div class="box box2 ">Static-position2</div>
+        <div class="box box3 ">Static-position3</div>
+
+
+        <!-- Create a static element and try applying top/left and verify it has no effect. -->
+
+        <div class="top-left">static-element-top-left-force-to-try</div>
+
+        <!-- Build a paragraph section  -->
+            <section class="static-block">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nulla, itaque sed! Est deleniti placeat ipsa aut similique aperiam quasi praesentium incidunt nostrum, in reiciendis minus fugiat amet voluptate libero soluta.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora corporis dolore quo nostrum aperiam adipisci illo libero nemo eveniet aspernatur, qui, esse expedita illum enim. Dolorem vel maxime neque officia?</p>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quia, dolore mollitia quod explicabo, quae modi temporibus doloremque veniam praesentium eos incidunt libero iure, minima voluptatem impedit laborum dolores ratione quis!</p>
+            </section>
+
+            <!-- 3rd-Create a card layout using static positioning  -->
+             <div class="card-static-all-element">
+                <img src="" alt="">
+                
+                        <h3>i Phone</h3>
+                        <p>this smart phone make easier your whole life ,easy to do anything in this smart phone</p>
+                        <button class="static-button">Buy now</button>
+                
+             </div>
+
+             <!-- task-Compare static elements inside flex vs normal layout -->
+              <div class="normal-box ">
+                    <div class="box-0 box1">1</div>
+                    <div class="box-0 box2">2</div>
+                    <div class="box-0 box3">3</div>
+              </div>
+
+              <div class="flex-container">
+                <div class="box-0 box1">1</div>
+                <div class="box-0 box2">2</div>
+                <div class="box-0 box3">3</div>
+              </div>
+
+
+          
+
+
+
+
+</body>
+</html>
